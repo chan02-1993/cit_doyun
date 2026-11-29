@@ -9,3 +9,4 @@
 20261107 cospro 연습문제풀이, input 함수, format 함수
 20261120 cospro 연습문제풀이
 20261128 python 내장함수 복습
+20261129 python 백준 문제풀이
