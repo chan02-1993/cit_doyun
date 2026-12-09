@@ -1,0 +1,17 @@
+A,B,V=map(int,input().split())
+"""
+Now=0
+Day=0
+while True:
+    Now += A
+    Day += 1
+    if Now >= V:
+        print(Day)
+        break
+    Now -= B
+"""
+day = (V - A)//(A - B)
+if (V - A) % (A - B) != 0:
+    day += 1
+print(day+1)
+
