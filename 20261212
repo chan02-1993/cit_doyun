@@ -1,0 +1,16 @@
+T=int(input())
+
+
+for i in range(T):
+    A,B=map(int,input().split())
+
+    if A<B:
+        A,B=B,A
+
+    ans=-1
+    for X in range(1,99999999):
+        if A * X % B == 0:
+            ans=A*X
+            break
+    print(ans)
+
