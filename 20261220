@@ -1,0 +1,30 @@
+C,K=map(int,input().split())
+num=int("1"+"0"*K)
+if C % num >= num / 2:
+    C = C-(C % num)+num
+else:
+    C = C-(C % num)
+print(C)
+    
+n=int(input())
+def size(a,b,c):
+    return(a*b+c*b+a*c)*2
+#a<=b<=c
+
+A=0
+B=0
+C=0
+for a in range(1,n+1):
+    for b in range(a,9999999999):
+        c=n/(a*b)
+        if b > c:
+            break
+        elif c%1!=0:
+            continue
+        A=a
+        B=b
+        C=int(c)
+
+
+print(A,B,C)
+
