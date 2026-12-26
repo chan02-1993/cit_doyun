@@ -13,3 +13,4 @@
 20261209 python 백준 문제풀이
 20261212 python 백준 문제풀이
 20261220 python 백준 문제풀이
+20261226 python number Systems, cospro 시험
