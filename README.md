@@ -14,3 +14,4 @@
 20261212 python 백준 문제풀이
 20261220 python 백준 문제풀이
 20261226 python number Systems, cospro 시험
+20270102 python 기초문법 복습
